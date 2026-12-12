@@ -22,3 +22,8 @@ roxmltree = "0.20"
 # drawing a font in itself (Memrium Packages)
 ttf-parser = "0.25"
 flate2 = "1"
+
+[patch.crates-io]
+vello_api = { git = "https://github.com/Supchik22/memrium" }
+vello_common = { git = "https://github.com/Supchik22/memrium" }
+vello_cpu = { git = "https://github.com/Supchik22/memrium" }
